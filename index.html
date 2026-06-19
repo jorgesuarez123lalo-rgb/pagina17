@@ -1,0 +1,143 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>BIENVENIDO A TRES VALLES VER</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body {
+    
+        background-color: #003366; 
+        background-image: linear-gradient(rgba(0, 51, 102, 0.8), rgba(0, 51, 102, 0.8)), url();
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center;    
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        font-family: 'Trebuchet MS', sans-serif;
+        color: #002244;
+        margin: 0;
+        padding: 0;
+    }
+    h1 {
+        color: #FFFFFF;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        margin-top: 20px;
+        letter-spacing: 2px;
+    }
+    .contenedor {
+        background-color: #FFFFFF;
+        border: 2px solid #0055aa;
+        padding: 25px;
+        margin: 15px;
+        width: 85%;
+        max-width: 700px;
+        border-radius: 40px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    .boton-musica {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background-color: #FFFFFF;
+        color: #003366;
+        border: 2px solid #003366;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 0.8em;
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .boton-personalizado {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #FFFFFF;
+        color: #003366;
+        border: 2px solid #003366;
+        border-radius: 12px;
+        padding: 12px 20px;
+        margin: 15px auto;
+        width: 75%;
+        text-decoration: none;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+    }
+    .boton-personalizado:hover {
+        transform: scale(1.05);
+        background-color: #003366;
+        color: #FFFFFF;
+        box-shadow: 0 5px 15px rgba(0, 51, 102, 0.4);
+    }
+    .fuentes {
+        text-align: left;
+        font-size: 0.8em;
+        margin-top: 15px;
+        border-top: 1px solid #ddd;
+        padding-top: 10px;
+    }
+    img {
+        border-radius: 15px;
+        max-width: 100%;
+        height: auto;
+        margin-top: 15px;
+        border: 3px solid #003366;
+    }
+</style>
+</head>
+<body>
+    <audio id="miMusica" src="justhe.mp3.mp3" autoplay="autoplay" loop></audio>
+    <button class="boton-musica" onClick="controlarMusica()">MÚSICA</button>
+
+    <h1> <u> TRES VALLES VER </u> </h1>
+
+    <div class="contenedor">
+        <p align="justify">
+            <strong>TRES VALLES VER</strong> es un municipio estratégico y vibrante ubicado en la vasta región de la Cuenca del Papaloapan. Es conocido como un pilar fundamental en la producción de azúcar gracias a su imponente ingenio, pero su valor va más allá de lo industrial. Es un lugar donde la calidez de su gente se mezcla con el verdor de sus cañaverales, creando un paisaje único en el estado de Veracruz. Aquí, las tradiciones se mantienen vivas en cada festividad, y su ubicación geográfica lo convierte en un punto de encuentro vital para el comercio y la cultura regional, destacando por su alegría, su gastronomía típica y su inalcanzable espíritu de progreso.
+        </p>
+    </div>
+
+    <div class="contenedor">
+        <h2>¡EXPLORA NUESTRO MUNICIPIO DE TRES VALLES!</h2>
+        
+        <a href="index (4).html" class="boton-personalizado">LUGAR DE INTERÉS</a>
+        <a href="index (2).html" class="boton-personalizado">ECONOMÍA</a>
+        <a href="index (3).html"class="boton-personalizado">COMERCIOS DE TRADICIÓN</a>
+        
+        <img src="index.png"width="450" alt="Imagen de Tres Valles">
+
+        <div class="fuentes">
+            <strong>LA INORMACION SE EXTRAJO DE:</strong>
+          <ul>
+              <li><a href="https://www.google.com">https://es.wikipedia.org/wiki/Municipio_de_Tres_Valles</a></li><div class="fuentes">
+              <p><strong>SI TIENE DUDAS CONTACTAR AL CORREO:</strong>
+              <a href="mailto:sarmientosuarezjorge491@gmail.com">Enviar correo</a> 
+            </ul>
+            <div id="sfch6384egjg4tw6t12f63gq4zbdqth2re9"></div><script type="text/javascript" src="https://counter11.optistats.ovh/private/counter.js?c=h6384egjg4tw6t12f63gq4zbdqth2re9&down=async" async></script><br><a href="https://www.contadorvisitasgratis.com"></a><noscript><a href="https://www.contadorvisitasgratis.com" title="descargar contador de visitas para web gratis"><img src="https://counter11.optistats.ovh/private/contadorvisitasgratis.php?c=h6384egjg4tw6t12f63gq4zbdqth2re9" border="0" title="descargar contador de visitas para web gratis" alt="descargar contador de visitas para web gratis"></a></noscript>
+      </div>
+    </div>
+
+    <script type="text/javascript">
+        var audio = document.getElementById("miMusica");
+        function controlarMusica() {
+            if (audio.paused) { 
+                audio.play(); 
+            } else { 
+                audio.pause(); 
+            }
+        }
+    </script>
+</body>
+</html>

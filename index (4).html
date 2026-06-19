@@ -1,0 +1,187 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>LUGARES DE INTERÉS - TRES VALLES VER</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body {
+        background-color: #003366; 
+        background-image: linear-gradient(rgba(0, 51, 102, 0.8), rgba(0, 51, 102, 0.8)), url(AZUL.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center;    
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        font-family: 'Trebuchet MS', sans-serif;
+        color: #002244;
+        margin: 0;
+        padding: 0;
+    }
+    h1 {
+        color: #FFFFFF;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        margin-top: 20px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+    .contenedor {
+        background-color: #FFFFFF;
+        border: 2px solid #0055aa;
+        padding: 30px;
+        margin: 15px;
+        width: 85%;
+        max-width: 750px;
+        border-radius: 40px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    .lugar-item {
+        text-align: left;
+        margin-bottom: 40px;
+        border-bottom: 1px dashed #0055aa;
+        padding-bottom: 20px;
+    }
+    .lugar-item:last-child {
+        border-bottom: none;
+    }
+    .lugar-item strong {
+        color: #003366;
+        font-size: 1.4em;
+        display: block;
+        margin-bottom: 10px;
+        text-decoration: underline;
+    }
+    .imagen-lugar {
+        display: block;
+        width: 100%;
+        max-width: 550px;
+        min-height: 250px;
+        background-color: #f0f0f0;
+        margin: 15px auto;
+        border: 3px solid #003366;
+        border-radius: 20px;
+        object-fit: cover;
+    }
+    .boton-musica {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background-color: #FFFFFF;
+        color: #003366;
+        border: 2px solid #003366;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 0.7em;
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .boton-volver {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #FFFFFF;
+        color: #003366;
+        border: 2px solid #003366;
+        border-radius: 12px;
+        padding: 12px 30px;
+        margin: 20px auto;
+        text-decoration: none;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+    }
+    .boton-volver:hover {
+        background-color: #003366;
+        color: #FFFFFF;
+        transform: scale(1.05);
+    }
+</style>
+</head>
+<body>
+
+    <audio id="miMusica" src="justhe.mp3.mp3" autoplay="autoplay" loop="loop"></audio>
+    <button class="boton-musica" onclick="controlarMusica()">MÚSICA ON/OFF</button>
+
+    <h1> <u> GUÍA TURÍSTICA DE TRES VALLES </u> </h1>
+
+    <div class="contenedor">
+        
+        <div class="lugar-item">
+            <strong>1. LAS VÍAS DE TRES VALLES </strong>
+          <p align="justify">Este emblemático sitio representa el corazón histórico y el alma ferroviaria de Tres Valles. Originalmente, las vías del tren fueron las venas que trajeron el progreso y la comunicación a nuestra región, permitiendo el florecimiento del comercio y la industria azucarera. Hoy en día, el Parque Las Vías se ha transformado en un paseo recreativo donde las familias pueden caminar junto a la antigua maquinaria y estructuras que narran el pasado de nuestros abuelos. Es, sin duda, el mejor lugar para entender cómo un pequeño asentamiento se convirtió en la ciudad vibrante que somos hoy, manteniendo viva la memoria del camino de hierro.</p>
+            <img src="IMG-20260429-WA0020.jpg" alt="Parque Las Vías" width="358" height="266" class="imagen-lugar" />
+        </div>
+
+        <div class="lugar-item">
+            <strong>2. EL TANQUE DEL AGUA DE TRES VALLES</strong>
+            <p align="justify">Elevándose sobre el paisaje urbano, el imponente Tanque del Agua no es solo una obra de ingeniería hidráulica necesaria para el abastecimiento local, sino un verdadero faro que orienta a propios y extraños. Con varias décadas de antigüedad, esta estructura ha sido testigo mudo del crecimiento acelerado de Tres Valles y de su transformación urbana. Para los habitantes locales, es un punto de referencia geográfico y un símbolo de la modernización de los servicios públicos. Su silueta recortada contra el cielo de la Cuenca es una de las imágenes más nostálgicas y representativas para cualquier tresvallense que regresa a su hogar después de mucho tiempo.</p>
+            <img src="TANQUE DEL AGUA.png"alt="El Tanque del Agua" class="imagen-lugar" />
+        </div>
+
+        <div class="lugar-item">
+            <strong>3. PARQUE EL ÁGUILA DE TRES VALLES</strong>
+            <p align="justify">Considerado por muchos como el punto de reunión social por excelencia, el Parque El Águila ofrece un respiro de tranquilidad en medio del bullicio cotidiano. Este espacio destaca por su diseño acogedor y su importancia en la vida civil del municipio. Es común ver a jóvenes estudiantes charlando después de clases, adultos mayores disfrutando de la fresca sombra de sus árboles y niños jugando en sus áreas abiertas. El parque ha sido sede de innumerables eventos culturales, ferias y actos cívicos, consolidándose como un espacio democrático donde se fortalece el tejido social y se celebra la identidad jarocha de nuestra comunidad trabajadora.</p>
+            <img src="ecologico.jpg" alt="Parque El Águila" class="imagen-lugar" />
+        </div>
+
+        <div class="lugar-item">
+            <strong>4. COMPLEJO DEPORTIVO TRES VALLES</strong>
+            <p align="justify">El Complejo Deportivo de Tres Valles es el epicentro de la salud, la disciplina y el talento local. Estas amplias instalaciones cuentan con espacios dedicados a diversas disciplinas como fútbol, béisbol y básquetbol, siendo el escenario de emocionantes torneos que unen a toda la Cuenca del Papaloapan. Más allá de la infraestructura física, este complejo representa el firme compromiso del municipio con el desarrollo integral de la juventud. Cada tarde, el lugar se llena de una energía vibrante con atletas que entrenan arduamente, recordándonos que Tres Valles es también una tierra de campeones, de valores deportivos y de un espíritu competitivo inquebrantable que nos llena de orgullo.</p>
+            <img src="complejo.jpg" alt="Complejo Deportivo" class="imagen-lugar" />
+        </div>
+
+      <div class="lugar-item">
+            <strong>5. EL CHAVO NEME DE TRES VALLES</strong>
+        <p align="justify">Nombrar "El Chavo Neme" es evocar un pedazo fundamental de la cultura popular contemporánea de Tres Valles. Este sitio se ha ganado un lugar especial en el mapa emocional de los ciudadanos debido a su singularidad y a la rica historia que lo rodea. Representa la esencia más pura de los barrios, la calidez de su gente y ese folklore único que solo se encuentra en las poblaciones del estado de Veracruz. Es un punto de referencia obligado para quienes buscan conocer la cara más auténtica, genuina y humana del municipio, donde las tradiciones orales, la convivencia diaria y las anécdotas locales son las verdaderas protagonistas de nuestra historia municipal.</p>
+          <img src="chavo neme.png" width="100%" height="263" class="imagen-lugar" />
+        </div>
+       <div class="lugar-item">
+            <strong>6. VIDEO TURÍSTICO DE TRES VALLES</strong>
+            <p align="justify">Te invitamos a disfrutar de este recorrido audiovisual que captura la esencia, los paisajes y la alegría de nuestra tierra. Un vistazo rápido a lo que hace de Tres Valles un lugar inolvidable en el corazón de Veracruz.</p>
+            
+            <div class="video-contenedor">
+                <iframe 
+                    src="CIUDADDD.mp4"
+                    title="Video Turístico Tres Valles" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="contenedor">
+        <a href="index.html" class="boton-volver">REGRESAR AL MENÚ PRINCIPAL</a>
+    </div>
+
+    <script type="text/javascript">
+        var audio = document.getElementById("miMusica");
+
+        
+        window.onload = function() {
+            audio.play().catch(function(error) {
+                console.log("Autoplay bloqueado. Usa el botón.");
+            });
+        }
+
+        function controlarMusica() {
+            if (audio.paused) { 
+                audio.play(); 
+            } else { 
+                audio.pause(); 
+            }
+        }
+    </script>
+</body>
+</html>

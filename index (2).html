@@ -1,0 +1,178 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>ECONOMÍA - TRES VALLES VER</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body {
+        background-color: #003366; 
+        background-image: linear-gradient(rgba(0, 51, 102, 0.8), rgba(0, 51, 102, 0.8)), url("file:///D:/M5S1/SEGUNDO PARCIAL/FONDO VINO.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center;    
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        font-family: 'Trebuchet MS', sans-serif;
+        color: #002244;
+        margin: 0;
+        padding: 0;
+    }
+    h1 {
+        color: #FFFFFF;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        margin-top: 20px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+    .contenedor {
+        background-color: #FFFFFF;
+        border: 2px solid #0055aa;
+        padding: 30px;
+        margin: 15px;
+        width: 85%;
+        max-width: 750px;
+        border-radius: 40px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    .lugar-item {
+        text-align: left;
+        margin-bottom: 40px;
+        border-bottom: 1px dashed #0055aa;
+        padding-bottom: 20px;
+    }
+    .lugar-item:last-child {
+        border-bottom: none;
+    }
+    .lugar-item strong {
+        color: #003366;
+        font-size: 1.4em;
+        display: block;
+        margin-bottom: 10px;
+        text-decoration: underline;
+    }
+    .imagen-lugar {
+        display: block;
+        width: 100%;
+        max-width: 550px;
+        min-height: 250px;
+        background-color: #f0f0f0;
+        margin: 15px auto;
+        border: 3px solid #003366;
+        border-radius: 20px;
+        object-fit: cover;
+    }
+    .boton-musica {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background-color: #FFFFFF;
+        color: #003366;
+        border: 2px solid #003366;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 0.7em;
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .boton-volver {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #FFFFFF;
+        color: #003366;
+        border: 2px solid #003366;
+        border-radius: 12px;
+        padding: 12px 30px;
+        margin: 20px auto;
+        text-decoration: none;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+    }
+    .boton-volver:hover {
+        background-color: #003366;
+        color: #FFFFFF;
+        transform: scale(1.05);
+    }
+</style>
+</head>
+<body>
+
+    <audio id="miMusica" src="justhe.mp3.mp3" autoplay="autoplay" loop="loop"></audio>
+    <button class="boton-musica" onclick="controlarMusica()">MÚSICA ON/OFF</button>
+
+    <h1> <u> ECONOMÍA Y COMERCIO LOCAL DE TRES VALLES </u> </h1>
+
+    <div class="contenedor">
+        
+        <div class="lugar-item">
+            <strong>1.COPPEL</strong>
+            <p align="justify">La llegada de Coppel a Tres Valles marcó un hito importante en la modernización del comercio minorista local. Esta tienda departamental ofrece a los habitantes acceso directo a una amplia variedad de productos que van desde telefonía y electrónica hasta muebles y ropa. Su sistema de crédito ha facilitado que muchas familias mejoren su calidad de vida y adquieran bienes para el hogar sin necesidad de trasladarse a ciudades más grandes, convirtiéndose además en una fuente constante de empleo formal para los jóvenes del municipio.</p>
+            <img src="coopel.jpg" alt="Coppel Tres Valles" class="imagen-lugar" />
+        </div>
+
+        <div class="lugar-item">
+            <strong>2.TIENDAS 3B DE TRES VALLES</strong>
+            <p align="justify">Tiendas 3B ha revolucionado el consumo diario en la región mediante su modelo de "hard discount" o precios bajos. Su presencia en Tres Valles representa un apoyo significativo para la economía familiar, ofreciendo productos de canasta básica a costos muy competitivos. Esta tienda es el punto de referencia para el ahorro cotidiano, donde la eficiencia y la practicidad permiten que el presupuesto de los tresvallenses rinda mucho más, fortaleciendo el dinamismo comercial en el centro de la localidad.</p>
+            <img src="tiendas 3 b.jpg" alt="Tiendas 3B" class="imagen-lugar" />
+        </div>
+
+        <div class="lugar-item">
+            <strong>3.SUPERMERCADOS LORES DE TRES VALLES</strong>
+            <p align="justify">Super Lores es una cadena con una fuerte identidad regional en el estado de Veracruz, y su sucursal en Tres Valles es pieza clave del abasto local. Conocida por su frescura en frutas, verduras y carnes, esta tienda se ha ganado la confianza de los consumidores a través de los años. Es un punto de encuentro donde el servicio al cliente y la variedad de marcas nacionales y regionales conviven para satisfacer las necesidades de alimentación de nuestra comunidad, manteniendo siempre una conexión cercana con la población cuenqueña.</p>
+            <img src="LORES.jpg" alt="Super Lores" class="imagen-lugar" />
+        </div>
+
+        <div class="lugar-item">
+            <strong>4.GASOLINERA LOCAL DE TRES VALLES</strong>
+            <p align="justify">Las estaciones de servicio en Tres Valles son el motor logístico que impulsa tanto el transporte público como la maquinaria agrícola necesaria para la zafra. La gasolinera no solo provee el combustible que mueve a la ciudad, sino que funciona como un nodo estratégico para los viajeros que transitan por la Cuenca del Papaloapan. Su operación continua asegura que el flujo de mercancías y el traslado de caña hacia el ingenio nunca se detenga, siendo un pilar invisible pero vital para la estabilidad económica municipal.</p>
+            <img src="GASOLINERIA.jpg" alt="Gasolinera Tres Valles" class="imagen-lugar" />
+        </div>
+
+        <div class="lugar-item">
+            <strong>5.BODEGA AURRERA DE TRES VALLES</strong>
+            <p align="justify">Bodega Aurrera representa uno de los pilares del comercio a gran escala en nuestro municipio. Al ofrecer una infraestructura amplia y una gama diversa de departamentos (desde abarrotes hasta farmacia y hogar), esta tienda ha logrado concentrar el flujo comercial de diversas comunidades cercanas que ven en Tres Valles un centro de distribución regional. Sus constantes promociones y su formato accesible han ayudado a estabilizar los precios locales y a generar una competencia saludable que beneficia directamente al bolsillo del consumidor.</p>
+            <img src="bodega aurrera.jpeg" alt="Bodega Aurrera" class="imagen-lugar" />
+        </div>
+
+        <div class="lugar-item">
+            <strong>6.INGENIO TRES VALLES</strong>
+            <p align="justify">El Ingenio Tres Valles es el verdadero motor industrial y el pilar económico más importante de nuestro municipio y de la Cuenca del Papaloapan. Considerado uno de los ingenios azucareros más modernos y con mayor capacidad de molienda en todo el país, genera miles de empleos directos e indirectos que benefician a cañeros, fleteros, obreros y cortadores. Su intensa actividad durante la época de zafra inyecta un dinamismo económico vital que activa el comercio local, consolidando la identidad productiva y el sustento de la gran mayoría de las familias tresvallenses.</p>
+            <img src="ingenio.jpg" alt="Ingenio Tres Valles" class="imagen-lugar" />
+        </div>
+
+    </div>
+
+    <div class="contenedor">
+        <a href="javascript:history.back()" class="boton-volver">REGRESAR AL MENÚ PRINCIPAL</a>
+    </div>
+
+    <script type="text/javascript">
+        var audio = document.getElementById("miMusica");
+        
+        window.onload = function() {
+            audio.play().catch(function(error) {
+                console.log("Autoplay bloqueado, se requiere interacción.");
+            });
+        }
+
+        function controlarMusica() {
+            if (audio.paused) { 
+                audio.play(); 
+            } else { 
+                audio.pause(); 
+            }
+        }
+    </script>
+</body>
+</html>

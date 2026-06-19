@@ -1,0 +1,161 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>ABARROTES SACRISTÁN - TRES VALLES VER</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body {
+        background-color: #003366; 
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-position: center;    
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        font-family: 'Trebuchet MS', sans-serif;
+        color: #002244;
+        margin: 0;
+        padding: 0;
+    }
+    h1 {
+        color: #FFFFFF;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        margin-top: 20px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+    .contenedor {
+        background-color: #FFFFFF;
+        border: 2px solid #0055aa;
+        padding: 30px;
+        margin: 15px;
+        width: 85%;
+        max-width: 750px;
+        border-radius: 40px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+    .detalle-tienda {
+        text-align: left;
+        margin-bottom: 20px;
+    }
+    .detalle-tienda strong {
+        color: #003366;
+        font-size: 1.6em;
+        display: block;
+        margin-bottom: 15px;
+        text-align: center;
+        border-bottom: 2px solid #003366;
+        padding-bottom: 10px;
+    }
+    .imagen-lugar {
+        display: block;
+        width: 100%;
+        max-width: 550px;
+        min-height: 300px;
+        background-color: #f0f0f0;
+        margin: 20px auto;
+        border: 3px solid #003366;
+        border-radius: 25px;
+        object-fit: cover;
+    }
+    .boton-musica {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background-color: #FFFFFF;
+        color: #003366;
+        border: 2px solid #003366;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        cursor: pointer;
+        font-weight: bold;
+        font-size: 0.7em;
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    .boton-volver {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #FFFFFF;
+        color: #003366;
+        border: 2px solid #003366;
+        border-radius: 12px;
+        padding: 12px 30px;
+        margin: 20px auto;
+        text-decoration: none;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        text-transform: uppercase;
+    }
+    .boton-volver:hover {
+        background-color: #003366;
+        color: #FFFFFF;
+        transform: scale(1.05);
+    }
+    .servicios {
+        background-color: #e6f2ff;
+        padding: 15px;
+        border-radius: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+    <audio id="miMusica" src="justhe.mp3.mp3" autoplay="autoplay" loop="loop"></audio>
+    <button class="boton-musica" onclick="controlarMusica()">MÚSICA ON/OFF</button>
+
+    <h1> <u> COMERCIOS DE TRADICIÓN </u> </h1>
+
+    <div class="contenedor">
+        
+        <div class="detalle-tienda">
+            <strong>ABARROTES SACRISTÁN DE TRES VALLES</strong>
+            
+            <p align="justify"><strong>Abarrotes Sacristán</strong> No es solo una tienda, es una institución dentro de la vida diaria de Tres Valles. A diferencia de las grandes cadenas internacionales, este establecimiento representa la esencia del comercio local basado en la confianza y el servicio personalizado. Por años, ha sido el punto de abastecimiento preferido por las familias tresvallenses que buscan productos de calidad, frescura y, sobre todo, un trato amable que los hace sentir como en casa. Su permanencia a lo largo del tiempo es testimonio de su importancia económica, funcionando como un pilar que sostiene el flujo comercial interno y fomenta el consumo dentro de nuestra propia comunidad.</p>
+
+            <p align="justify">Ubicada estratégicamente para servir a los habitantes locales, la tienda ofrece desde productos de primera necesidad hasta artículos especializados que son difíciles de encontrar en otros lugares. Su compromiso con el pueblo se refleja en la frescura de sus insumos y en la calidez con la que reciben a cada cliente, convirtiendo una simple compra en una experiencia de convivencia vecinal. En Abarrotes Sacristán, la tradición se une con el esfuerzo diario para demostrar que el corazón económico de Tres Valles late con más fuerza en sus negocios propios.</p>
+
+            <div class="servicios">
+                <center>
+                    <p><strong>¿Qué nos distingue?</strong></p>
+                    <p>Calidad Garantizada • Atención Personalizada • Tradición Familiar • Precios Justos</p>
+                </center>
+            </div>
+
+            <img src="sacristan.png" alt="Fachada Abarrotes Sacristán" class="imagen-lugar" />
+        </div>
+
+    </div>
+
+    <div class="contenedor">
+        <a href="index.html" class="boton-volver">REGRESAR AL MENÚ PRINCIPAL</a>
+    </div>
+
+    <script type="text/javascript">
+        var audio = document.getElementById("miMusica");
+        
+        window.onload = function() {
+            audio.play().catch(function(error) {
+                console.log("Reproducción automática esperando interacción.");
+            });
+        }
+
+        function controlarMusica() {
+            if (audio.paused) { 
+                audio.play(); 
+            } else { 
+                audio.pause(); 
+            }
+        }
+    </script>
+</body>
+</html>
